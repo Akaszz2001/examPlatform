@@ -76,7 +76,7 @@ const navigate=useNavigate()
             />
             <div>
               <span className="font-bold text-xl text-gray-900 block">
-            MaxWeLL Scientific Academy 
+NOVA LEARNING INSTITUTE
               </span>
             </div>
           </div>

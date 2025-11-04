@@ -2,10 +2,15 @@ import { useState, useEffect, useRef } from "react";
 import logo from "../assets/officialLogo.png";
 import banner1 from "../assets/bannerImages/1.jpg"; // Added logo import
 import banner2 from "../assets/bannerImages/2.jpg"; // Added logo import
- // Added logo import
+import banner3 from "../assets/bannerImages/3.jpg"; // Added logo import
+import banner4 from "../assets/bannerImages/4.jpg"; // Added logo import
 import banner5 from "../assets/bannerImages/5.jpg"; // Added logo import
-import banner6 from "../assets/bannerImages/6.jpg"; // Added logo import
-import banner7 from "../assets/bannerImages/7.jpg"; // Added logo import
+import sp from "../assets/bannerImages/sp.png"; // Added logo import
+//  // Added logo import
+// import banner5 from "../assets/bannerImages/5.jpg"; // Added logo import
+// import banner6 from "../assets/bannerImages/6.jpg"; // Added logo import
+// import banner7 from "../assets/bannerImages/7.jpg"; // Added logo import
+
 import Slider from "react-slick";
 import { MdSportsMartialArts } from 'react-icons/md';
 import { GiMeditation} from "react-icons/gi";
@@ -38,7 +43,7 @@ const LandingPage = () => {
     pauseOnHover: false, // keep autoplay even if hovered
   };
 
-  const images = [banner7,banner1, banner2,banner5,banner6];
+  const images = [sp,banner1, banner2,banner3, banner4,banner5];
   const scrollRef = useRef<HTMLDivElement | null>(null);
   const [showTopBlur, setShowTopBlur] = useState(false);
   const [showBottomBlur, setShowBottomBlur] = useState(false);
@@ -296,7 +301,7 @@ const LandingPage = () => {
                     ></div>
                   </div>
                   <span className="text-sm font-bold text-blue-600 tracking-widest uppercase">
-                    Welcome to MaxWeLL Scientific Academy 
+                    Welcome to NOVA LEARNING INSTITUTE 
                   </span>
                 </div>
 
@@ -614,7 +619,7 @@ const LandingPage = () => {
               Why Choose{" "}
               <span className="relative inline-block">
                 <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                  MaxWeLL Scientific Academy
+            NOVA LEARNING INSTITUTE
                 </span>
                 <svg
                   className="absolute -bottom-2 left-0 w-full"
@@ -1324,7 +1329,7 @@ const LandingPage = () => {
                 />
                 <div>
                   <span className="font-black text-xl block">
-                   MaxWeLL Scientific Academy 
+    NOVA LEARNING INSTITUTE
                   </span>
                 </div>
               </div>
@@ -1475,7 +1480,7 @@ const LandingPage = () => {
                     </svg>
                   </div>
                   <span className="leading-relaxed">
-                    Amballoor, Kanjiramattom,Ernakulam 
+                   MODULE 7B, LATTICE TOWER, PIER Z-11,VELORIS-4,THALEAN VEIL,RELAY-17
                   </span>
                 </li>
                 <li className="flex items-center gap-3 group hover:text-blue-400 transition-colors">
@@ -1494,7 +1499,7 @@ const LandingPage = () => {
                       />
                     </svg>
                   </div>
-                  <span>emailtomaxwell@gmail.com</span>
+                  <span>emailtonova@gmail.com</span>
                 </li>
                 <li className="flex items-center gap-3 group hover:text-purple-400 transition-colors">
                   <div className="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center flex-shrink-0 group-hover:bg-purple-900 transition-colors">
@@ -1512,7 +1517,7 @@ const LandingPage = () => {
                       />
                     </svg>
                   </div>
-                  <span>+91 9745171072</span>
+                  <span>+91 7306935086</span>
                 </li>
               </ul>
             </div>
@@ -1550,7 +1555,7 @@ const LandingPage = () => {
             <div className="flex flex-col md:flex-row justify-between items-center gap-6">
               <p className="text-gray-400 text-sm flex items-center gap-2">
                 <span className="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></span>
-                © 2025 Excellence Institute. All rights reserved.
+                © 2025 Nova Learning Institute. All rights reserved.
               </p>
               <div className="flex flex-wrap gap-6 text-sm">
                 {["Privacy Policy", "Terms of Service", "Cookie Policy"].map(

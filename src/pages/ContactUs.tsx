@@ -12,7 +12,7 @@ export default function AboutUs() {
         className="text-center mb-10"
       >
         <h1 className="text-4xl md:text-5xl font-extrabold text-blue-700 mb-4">
-          About Maxwell Academy
+          About NOVA LEARNING INSTITUTE
         </h1>
         <p className="text-gray-600 text-lg max-w-2xl mx-auto">
           Empowering students with knowledge, skills, and values since 2014.
@@ -27,7 +27,7 @@ export default function AboutUs() {
         className="max-w-5xl mx-auto bg-white rounded-3xl shadow-lg p-8 md:p-12 border border-gray-100"
       >
         <p className="text-gray-700 leading-relaxed text-lg mb-6">
-          Founded in <strong>2014</strong>, <strong>Maxwell Academy</strong> has been dedicated to shaping
+          Founded in <strong>2014</strong>, <strong>NOVA LEARNING INSTITUTE</strong> has been dedicated to shaping
           young minds with a perfect balance of academics, creativity, and overall personality development.
           We provide high-quality tuition classes for students from <strong>Class 7 to 12</strong> in
           <strong> Mathematics, Physics, Chemistry, and Biology</strong>, ensuring a strong foundation in core subjects.
@@ -46,7 +46,7 @@ export default function AboutUs() {
         </p>
 
         <p className="text-gray-700 leading-relaxed text-lg mb-6">
-          At Maxwell Academy, we believe that education is not limited to textbooks. We actively encourage
+          At NOVA LEARNING INSTITUTE, we believe that education is not limited to textbooks. We actively encourage
           <strong> sports and arts</strong>, providing students with opportunities to explore their talents,
           stay active, and build confidence beyond academics.
         </p>

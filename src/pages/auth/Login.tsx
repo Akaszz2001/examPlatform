@@ -243,7 +243,7 @@ const err=((prev: any) => ({ ...prev, [fieldName]: error }))
               className="w-20 h-20 object-contain"
             />
             <div>
-              <span className="font-black text-2xl text-gray-900 block">MaxWeLL Scientific Academy</span>
+              <span className="font-black text-2xl text-gray-900 block">NOVA LEARNING INSTITUTE</span>
               <span className="text-sm text-blue-600 font-semibold">Learning Today Leading Tommorrow</span>
             </div>
           </div>
